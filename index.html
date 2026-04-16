@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bekzodjon Azimov</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+      <button class="toggle" onclick="toggleTheme()">Dark Mode</button>
+
+<header class="hero fade">
+  <div class="container">
+    <h1 class="reveal">Bekzodjon Azimov</h1>
+    <p class="subtitle reveal">Building simple, meaningful digital experiences.</p>
+  </div>
+</header>
+
+<section class="container fade">
+  <h2>About</h2>
+  <p>
+    I’m a computer science student with a foundation in frontend development and a strong interest in creating intuitive, user-focused products.
+    <br><br>
+    Currently, I work full-time while studying remotely — a journey that has shaped my discipline, consistency, and ability to grow independently.
+    <br><br>
+    I’m focused on turning ideas into real, useful applications while continuously improving my skills.
+  </p>
+</section>
+
+<section class="container fade">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Responsive Design</span>
+    <span>UI/UX</span>
+    <span>Git</span>
+  </div>
+</section>
+
+<section class="container fade">
+  <h2>Selected Work</h2>
+
+  <div class="project">
+    <h3>Personal Portfolio Website</h3>
+    <p>
+      A minimal, responsive website designed to present my work and ideas clearly.
+      Focused on simplicity, readability, and user experience.
+    </p>
+    <a href="https://github.com/SomePrivate" target="_blank">View on GitHub →</a>
+  </div>
+
+  <div class="project">
+    <h3>Frontend Practice</h3>
+    <p>
+      A collection of small projects and UI experiments built to strengthen my understanding of layout, responsiveness, and clean design.
+    </p>
+  </div>
+
+</section>
+
+<section class="container contact fade">
+  <h2>Contact</h2>
+  <p>azimovworks@gmail.com</p>
+</section>
+
+<footer class="fade">
+  <p>© 2026 Bekzodjon Azimov</p>
+</footer>
+
+<script>
+  
+    const elements = document.querySelectorAll(".fade");
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("show");
+        }
+      });
+    });
+    elements.forEach(el => observer.observe(el));
+  
+  
+    window.onload = () => {
+      document.querySelectorAll(".reveal").forEach((el, i) => {
+        setTimeout(() => {
+          el.classList.add("show");
+        }, i * 200);
+      });
+    };
+  
+    
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+  
+      if (document.body.classList.contains("dark")) {
+        localStorage.setItem("theme", "dark");
+      } else {
+        localStorage.setItem("theme", "light");
+      }
+    }
+  
+   
+    if (localStorage.getItem("theme") === "dark") {
+      document.body.classList.add("dark");
+    }
+  </script>
+
+</body>
+</html>

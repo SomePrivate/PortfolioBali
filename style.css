@@ -1,0 +1,148 @@
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", Arial, sans-serif;
+    background: #ffffff;
+    color: #1d1d1f;
+    line-height: 1.6;
+    scroll-behavior: smooth;
+  }
+  
+  .container {
+    max-width: 720px;
+    margin: auto;
+    padding: 40px 20px;
+  }
+  
+
+  .hero {
+    padding: 100px 20px 60px;
+    text-align: center;
+  }
+  
+  h1 {
+    font-size: 36px;
+    font-weight: 600;
+    margin: 0;
+  }
+  
+  .subtitle {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #6e6e73;
+  }
+  
+
+  h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+  
+ 
+  .skills span {
+    display: inline-block;
+    background: #f5f5f7;
+    padding: 8px 12px;
+    margin: 5px;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+  
+
+  .project {
+    margin-bottom: 30px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .project:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+  }
+  
+  .project a {
+    text-decoration: none;
+    color: #0071e3;
+    font-size: 14px;
+  }
+  
+
+  .contact {
+    text-align: center;
+  }
+  
+
+  footer {
+    text-align: center;
+    font-size: 13px;
+    color: #6e6e73;
+    padding: 20px;
+  }
+  
+
+  .fade {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: all 0.8s ease;
+  }
+  
+  .fade.show {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.6s ease;
+  }
+  
+  .reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+
+
+    body.dark {
+        background: #000000;
+        color: #f5f5f7;
+      }
+      
+      body.dark .project {
+        background: #1c1c1e;
+      }
+      
+      body.dark .skills span {
+        background: #2c2c2e;
+        color: #f5f5f7;
+      }
+      
+      body.dark footer {
+        color: #8e8e93;
+      }
+      
+      body.dark .subtitle {
+        color: #a1a1a6;
+      }
+      
+      body.dark .project a {
+        color: #2997ff;
+      }
+
+      toggle {
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        padding: 8px 12px;
+        border: none;
+        border-radius: 8px;
+        background: #f5f5f7;
+        cursor: pointer;
+        font-size: 13px;
+        transition: 0.3s ease;
+      }
+      
+      body.dark .toggle {
+        background: #1c1c1e;
+        color: #f5f5f7;
+      }
+    
+  }
